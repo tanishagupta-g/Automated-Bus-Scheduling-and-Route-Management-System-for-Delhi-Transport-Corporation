@@ -8,7 +8,7 @@ A full-stack web application for automated bus scheduling (linked & unlinked dut
 ---
 
 ## Table of Contents
-
+#all Table contents
 1. [Project Overview](#project-overview)
 2. [System Architecture](#system-architecture)
 3. [Features](#features)
