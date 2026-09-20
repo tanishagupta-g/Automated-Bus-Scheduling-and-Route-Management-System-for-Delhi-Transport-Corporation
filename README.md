@@ -48,18 +48,18 @@ The DTC Operations Hub replaces manual bus scheduling and route planning with an
 └───────────────────────┬─────────────────────────────┘
                         │ REST API (JSON)
 ┌───────────────────────▼─────────────────────────────┐
-│               Flask Web Server (Python)              │
+│               Flask Web Server (Python)             │
 │                     app.py                          │
 └────────────┬──────────────────────┬─────────────────┘
              │                      │
 ┌────────────▼──────┐   ┌───────────▼─────────────────┐
-│  scheduler.py     │   │     route_manager.py         │
-│  - Linked Duty    │   │  - Overlap Detection         │
-│  - Unlinked Duty  │   │  - Coverage Analysis         │
+│  scheduler.py     │   │     route_manager.py        |
+│  - Linked Duty    │   │  - Overlap Detection        │
+│  - Unlinked Duty  │   │  - Coverage Analysis        │
 └───────────────────┘   └─────────────────────────────┘
              │
 ┌────────────▼──────────────────────────────────────┐
-│              In-Memory Data Store                  │
+│              In-Memory Data Store                 │
 │   buses_db | crews_db | duties_db | routes_db     │
 └───────────────────────────────────────────────────┘
 ```
