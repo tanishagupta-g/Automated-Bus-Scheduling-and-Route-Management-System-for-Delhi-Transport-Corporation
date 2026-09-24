@@ -1,6 +1,7 @@
 # DTC Automated Bus Scheduling & Route Management System
 
 **Transport Corporation — Operations Hub**
+
 ---
 
 A full-stack web application for automated bus scheduling (linked & unlinked duties) and GIS-based route management. Built with Python (Flask) backend and a custom HTML/CSS/JS frontend.
@@ -515,7 +516,7 @@ To connect a real database, replace the `buses_db`, `crews_db`, `duties_db`, `ro
 - **Notifications** — SMS/email alerts for schedule changes and rest period warnings
 - **Historical Analytics** — Trip performance, delay tracking, fuel consumption reports
 
------
+
 
 ---
 
