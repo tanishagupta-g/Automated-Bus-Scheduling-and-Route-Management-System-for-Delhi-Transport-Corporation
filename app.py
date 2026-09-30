@@ -118,7 +118,7 @@ def get_crew(crew_id):
         return jsonify({"error": "Crew not found"}), 404
     return jsonify(crew)
 
-# ─── SCHEDULING ENDPOINTS ─────────────────────────────────────────
+# ─── SCHEDULING ENDPOINTS 
 @app.route("/api/schedule/linked", methods=["POST"])
 def create_linked_schedule():
     data = request.get_json()
@@ -212,7 +212,7 @@ def delete_route(route_id):
     del routes_db[route_id]
     return jsonify({"message": "Route deleted"})
 
-# ─── DASHBOARD STATS ─────────────────────────────────────────────
+# ─── DASHBOARD STATS
 @app.route("/api/dashboard/stats", methods=["GET"])
 def dashboard_stats():
     buses = list(buses_db.values())
