@@ -3,19 +3,19 @@ DTC Bus Scheduling Algorithms
 Linked Duty: crew stays with one bus throughout shift
 Unlinked Duty: crews hand over buses, rest periods managed
 """
-
+#import 
 import random
 from datetime import datetime, timedelta
 from typing import List, Dict, Any
 
-
+#here linking duty scheduler 
 class LinkedDutyScheduler:
     """
     Linked duty scheduling: each crew is assigned to exactly one bus
     and remains with it for their entire shift. No handovers.
     Algorithm: greedy assignment based on depot matching + shift alignment.
     """
-
+#timing 
     SHIFT_WINDOWS = {
         "Morning":   ("05:00", "13:00"),
         "Afternoon": ("13:00", "21:00"),
@@ -139,7 +139,7 @@ class LinkedDutyScheduler:
             trip_num += 1
         return trips
 
-
+#unlinkedduty
 class UnlinkedDutyScheduler:
     """
     Unlinked duty scheduling: crew members complete assigned trips,
